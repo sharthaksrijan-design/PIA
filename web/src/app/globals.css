@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-identity-teal: #14b8a6;
+  --color-identity-turquoise: #40E0D0;
+  --color-identity-lavender: #E6E6FA;
+  --color-identity-dark: #0f172a;
+
+  --background: #0f172a;
+  --foreground: #f8fafc;
+}
+
+:root {
+  --background: #0f172a;
+  --foreground: #f8fafc;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}

@@ -1,4 +1,8 @@
-__pycache__/
-ckpt/
-*.txt
-!requirements.txt
+node_modules/
+.env
+.env.local
+.next/
+dist/
+out/
+build/
+*.log
